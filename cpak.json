@@ -4,7 +4,7 @@
   "name": "Element",
   "description": "Communicate securely over Matrix.",
   "version": "1.12.25",
-  "image": "ghcr.io/containerpak/element@sha256:082cf2ead864317ade3fea7a2fc50c60a7320ab3842a9b41fc797b45d26a9371",
+  "image": "ghcr.io/containerpak/element@sha256:17f23e0e036eb6eb4815b523c5364277ea057deb06bcc18ddedff53ea86591a9",
   "binaries": [
     "/usr/bin/element"
   ],
